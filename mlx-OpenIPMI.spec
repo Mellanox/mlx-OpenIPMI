@@ -43,6 +43,9 @@ Vendor: Mellanox Technologies
 BuildRequires: popt-devel
 BuildRequires: ncurses-devel
 BuildRequires: openssl-devel
+BuildRequires: autoconf
+BuildRequires: automake
+BuildRequires: libtool
 Provides: OpenIPMI
 Provides: OpenIPMI-libs
 Provides: OpenIPMI-modalias
