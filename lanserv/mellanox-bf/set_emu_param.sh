@@ -979,7 +979,7 @@ if [ "$t" = "$fru_timer" ]; then
 	###################################
 	lscpu > $EMU_PARAM_DIR/cpuinfo
 	cat /proc/cpuinfo >> $EMU_PARAM_DIR/cpuinfo
-	truncate -s 6200 $EMU_PARAM_DIR/cpuinfo
+	truncate -s 8192 $EMU_PARAM_DIR/cpuinfo
 
 
 	##########################################
