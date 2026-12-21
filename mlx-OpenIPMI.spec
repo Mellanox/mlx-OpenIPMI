@@ -28,7 +28,7 @@
 
 %{!?_name: %define _name mlx-OpenIPMI}
 %{!?_version: %define _version 2.0.25}
-%{!?_release: %define _release 3}
+%{!?_release: %define _release 3.9.4}
 
 Summary: %{_name} - Library interface to IPMI
 Name: %{_name}
@@ -107,6 +107,10 @@ make %{?_smp_mflags}
 /etc/rsyslog.d/set_emu_param.conf
 
 %changelog
+* Mon Dec 21 2026 Qian Sun <qians@nvidia.com> - 2.0.25-3.9.4
+- Bump the RPM release so upgrades do not depend on Git hash ordering.
+- Include the BSP release series in the RPM release.
+
 * Thu May 20 2021 Asmaa Mnebhi <asmaa@nvidia.com> - 2.0.25-3
 - Update version number to 2.0.25-3
 
