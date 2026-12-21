@@ -28,7 +28,7 @@
 
 %{!?_name: %define _name mlx-OpenIPMI}
 %{!?_version: %define _version 2.0.25}
-%{!?_release: %define _release 3}
+%{!?_release: %define _release 4.18.0}
 
 Summary: %{_name} - Library interface to IPMI
 Name: %{_name}
@@ -109,6 +109,9 @@ rm -f %{buildroot}/usr/lib64/OpenIPMI/*.la %{buildroot}/usr/lib64/OpenIPMI/*.a
 /usr/lib64/OpenIPMI/*.so*
 
 %changelog
+* Mon Dec 21 2026 Qian Sun <qians@nvidia.com> - 2.0.25-4.18.0
+- Bump the RPM release so upgrades do not depend on Git hash ordering.
+
 * Thu May 20 2021 Asmaa Mnebhi <asmaa@nvidia.com> - 2.0.25-3
 - Update version number to 2.0.25-3
 
